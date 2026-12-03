@@ -19,18 +19,18 @@ Binance 币安（专享 15% 交易手续费返还）→ [**《币安专属邀请
 | -------- | -------- | -------- | -------- |
 | 1  | [TAG](#TAG) | [官网](https://558343.dedicated-afflink.com/#/auth/dvmePpjQ) | ¥114/500GB **$${\color{red}{有250+高速线路与超多家宽线路!}}$$**<br>**$${\color{red}{覆盖全球100+个国家(含卫星网络)!}}$$**|
 | 2  | [边界云](#边界云) | [官网](https://www.bianjiecloud.com/r/LQB7NF) | ¥189年付/每月100G(标准·年付) <br>¥688年付/每月200G(尊享·年付)<br>目前均为年付·分为标准和尊享两大类、均有IPEL優化線路<br>但尊享有企业级专线速度更快体验更稳定！优先推荐尊享! |
-| 3  | [白月光](#白月光) | [官网](https://www.sibker.com/register?invite_code=QrfMO4F8) | ¥99/季/100G,¥189/季/250G,IEPL专线CN2+CMIN2+4837线路！<br>全球 76+ 国家/地区，105+节点覆盖+SS协议 |
-| 4  | [苏菲家宽](#苏菲家宽) | [官网](https://www.sufe.pro/register?code=wRwmqe9Q) | ¥50/800GB【日本KDDI原生家宽】<br>¥30/420GB【美国AT&T静态家宽】<br>¥198/1600GB【全球家宽·基本涵盖大部分地区】  |
+| 3  | [白月光](#白月光) | [官网](https://www.sibker.com/register?invite_code=om7elsM2) | ¥99/季/100G,¥189/季/250G,IEPL专线CN2+CMIN2+4837线路！<br>全球 76+ 国家/地区，105+节点覆盖+SS协议 |
+| 4  | [苏菲家宽](#苏菲家宽) | [官网](https://www.sufe.pro/register?code=wRwmqe9Q) | ¥30/420GB【美国AT&T静态家宽】<br>¥198/1600GB【全球家宽·基本涵盖大部分地区】 含透传专线！  |
 
 # 二、主力推荐（性价比）
 | 序号 | 机场名（点击跳转详情） | 官网 | 套餐与特色（默认月付） |
 | -------- | -------- | -------- | -------- |
-| 1  | [鲨鱼云](#鲨鱼云) | [官网](https://www.shayux.com/register?invite_code=FtPDVlqi) | ¥20/100GB,台,日,美家宽、IPEL专线等、速度体验很不错 |
+| 1  | [鲨鱼云](#鲨鱼云) | [官网](https://www.shayux.com/register?invite_code=FtPDVlqi) | ¥20/100GB,台,日,美家宽、IPEL专线等、速率5G口总体体验很不错 |
 | 2  | [落云](#落云) | [官网](https://wwww.luoyun7.com/#/register?code=UVI42l9q) | ¥16/300GB,**$${\color{red}{有南极,冰岛等稀缺iP,原生IP,住宅iP}}$$** |
 | 3  | [雪山机场](#雪山机场) | [官网](https://www.xueshan.shop/#/register?code=h0lPgItf) | ¥9.9/500GB,¥39.9/1.5TB(长期)¥799/永久<br>**$${\color{red}{送期限EMBY,含家宽·原生节点！另有分销套餐！}}$$** |
 | 4  | [星链机场](#星链机场) | [官网](https://xship.top/?TyW6eXj) | ¥12/188GB ¥35/688G,三网优化IPLC专线,50+地区<br>**$${\color{red}{注册就送永久免费888PB·不稳定·长期使用建议购买}}$$** |
 | 5  | [茶艺云](#茶艺云) | [官网](https://cloud.teaartcloud.com/#/register?code=I1gLJAh3) | ¥18/100,精品机场、主流区域、首推移动联通！解锁OK |
-| 6  | [飞鸟云](#飞鸟云) | [官网](https://fn1.476579.xyz/#/register?code=CPxiG6b6) | ¥10/200G(长期)主要为美日新台港,不限设备数量！ |
+| 6  | [飞鸟云](#飞鸟云) | [官网](https://feiniaoyun.top/#/register?code=CPxiG6b6) | ¥10/200G(长期)主要为美日新台港,不限设备数量！ |
 | 7  | [果冻加速](#果冻加速) | [官网](https://guodongjiasu.com/#/register?code=yO3p6doW) | ¥9.9/不限量(月付)无审计、不限量！<br>适合大流量PT下载使用！ |
 
 
@@ -104,7 +104,7 @@ Binance 币安（专享 15% 交易手续费返还）→ [**《币安专属邀请
 * 🤩全球 76+ 国家/地区，105+ 节点覆盖、Shadowsocks 协议·在线限制5台设备
 
 
-[白月光官网<IP会太脏无法访问>](https://www.sibker.com/register?invite_code=QrfMO4F8)
+[白月光官网<IP会太脏无法访问>](https://www.sibker.com/register?invite_code=om7elsM2)
 <details>
 <summary>套餐价格</summary>
 
@@ -210,7 +210,7 @@ Binance 币安（专享 15% 交易手续费返还）→ [**《币安专属邀请
 
 ### 雪山机场
 
-套餐价格：¥9.9/500GB（月付）    ¥39.9/1500GB（不限时） ¥799 三不限！永久买断！
+套餐价格：¥9.9/500GB（月付） ¥39.9/1500GB（不限时） 套餐年付有折扣！
 
 特点：
 * 💥有家宽节点（香港，台湾，韩国等）、套餐赠送EMBY期限跟套餐时间一样！
@@ -305,7 +305,7 @@ Binance 币安（专享 15% 交易手续费返还）→ [**《币安专属邀请
 * ✅不限网速，不限设备数量！
 * ✅建议当作备用的不二之选！
 
-[飞鸟云官网](https://fn1.476579.xyz/#/register?code=CPxiG6b6)
+[飞鸟云官网](https://feiniaoyun.top/#/register?code=CPxiG6b6)
 <details>
 <summary>套餐价格</summary>
 
